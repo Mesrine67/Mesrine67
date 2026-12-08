@@ -1,41 +1,33 @@
 <h1 align="center">Salut, moi c’est PaPi 👋</h1>
 
 <p align="center">
-  <strong>Je développe des outils, des applications et des interfaces autour de FXMP, GTA et FiveM.</strong>
+  <strong>Je développe FXMP : apps Windows en Rust/Tauri, outils GTA/FiveM et services web.</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mesrine67?tab=repositories">Mes dépôts</a>
+  <a href="https://vi.fxmp.org/">FXMP VI</a>
   ·
-  <a href="https://github.com/Mesrine67/fxmpOS">FXMP OS</a>
+  <a href="https://fxmp.org/">FXMP.org</a>
   ·
-  <a href="https://github.com/Mesrine67/rage-cli">Outils RAGE</a>
+  <a href="https://github.com/Mesrine67?tab=repositories">Mes dépôts publics</a>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,nodejs,lua,rust,cpp,tauri,postgres,docker,git" alt="Technologies : TypeScript, JavaScript, React, Next.js, Node.js, Lua, Rust, C++, Tauri, PostgreSQL, Docker et Git" />
-</p>
+## Projet principal : FXMP VI Desktop
 
-## Ce que je construis
+Une application Windows pour organiser ses dossiers locaux et consulter ses diagnostics. Le [portail FXMP VI](https://vi.fxmp.org/) présente le projet et ses téléchargements.
 
-- **FXMP** — applications desktop et outils pour travailler avec les assets de GTA V, FiveM et RedM.
-- **Applications web et bots** — tableaux de bord, automatisations et intégrations communautaires.
-- **Outils RAGE** — exploration de formats, archives, ressources et contenus de jeux.
-- **Interfaces** — expériences web et UI pensées pour être claires, réactives et agréables à utiliser.
+## Autres projets
 
-## Quelques projets
-
-| Projet | Description |
+| Projet | À quoi il sert |
 | --- | --- |
-| [FXMP OS](https://github.com/Mesrine67/fxmpOS) | Application desktop FXMP et mises à jour signées. |
-| [FXMP Tools (CFX Tools)](https://github.com/Mesrine67/fxmp-tools-releases) | Application de bureau pour inspecter et préparer les assets GTA V, FiveM et RedM. Le dépôt lié publie les installateurs et mises à jour. |
-| [Dashboard et bot Discord FXMP](https://discord.fxmp.org/) | Tableau de bord et bot musical Discord, avec lecture, file d’attente et commandes vocales. |
-| [FXMP Beta](https://beta.fxmp.org/) | Environnement web de test et de développement de l’écosystème FXMP. |
-| Bot Telegram FXMP | Bot privé en TypeScript pour les outils et services FXMP. |
+| [FXMP OS](https://github.com/Mesrine67/fxmpOS) | Application desktop FXMP avec installateurs et mises à jour signés. |
+| [RAGE CLI](https://github.com/Mesrine67/rage-cli) | Outil en ligne de commande pour inspecter les archives et ressources du moteur RAGE. |
+| [HébergTonServ Desktop](https://github.com/Mesrine67/hebergtonserv-desktop) | Application Tauri pour gérer des connexions SSH et des panels d’hébergement. |
+| [FXMP Tools Releases](https://github.com/Mesrine67/fxmp-tools-releases/releases) | Téléchargements Windows, signatures et mises à jour de FXMP Tools. Ce dépôt ne contient pas le code source. |
 
-## Ma façon de travailler
+Je travaille surtout avec Rust, Tauri, TypeScript, React et Next.js. J’aime autant soigner l’interface que rendre les mises à jour et les déploiements fiables.
 
-J’aime partir d’un besoin concret, construire une solution utilisable, puis la faire évoluer avec des retours et des tests. Je travaille autant sur l’interface que sur les services, l’intégration et le déploiement.
+## Activité GitHub
 
 <p align="center">
   <a href="https://github.com/Mesrine67">
